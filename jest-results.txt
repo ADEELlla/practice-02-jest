@@ -1,0 +1,34 @@
+> shop-cart@1.0.0 test
+> jest --runInBand --verbose --colors --reporters=default
+
+ PASS  tests/pricing.test.js
+  ✓ getQuantityDiscount: 0 шт. — скидка 0 руб. (4 ms)
+  ✓ getQuantityDiscount: 2 шт. — скидка 0 руб.
+  ✓ getQuantityDiscount: 3 шт. — скидка 15 руб. (1 ms)
+  ✓ getQuantityDiscount: 4 шт. — скидка 20 руб. (1 ms)
+  ✓ getQuantityDiscount: 5 шт. — скидка 50 руб.
+  ✓ getQuantityDiscount: 9 шт. — скидка 90 руб. (1 ms)
+  ✓ getQuantityDiscount: 10 шт. — скидка 150 руб.
+  ✓ getQuantityDiscount: 11 шт. — скидка 165 руб. (1 ms)
+  ✓ getCategoryDiscount: 5% на книги и 7% на электронику (1 ms)
+  ✓ getCategoryDiscount: при subtotal 9999 скидка только на книги (1 ms)
+  ✓ getTotal учитывает все три вида скидок
+  ✓ getTotal возвращает 0, если скидки превышают подытог (1 ms)
+
+ PASS  tests/formatter.test.js
+  ✓ formatPrice форматирует число с копейками (3 ms)
+  ✓ formatPrice бросает ошибку для строки (15 ms)
+  ✓ pluralizeItems правильно склоняет слово товар (2 ms)
+
+ PASS  tests/cart.test.js
+  ✓ createCart возвращает пустой массив (2 ms)
+  ✓ addItem добавляет новый товар (1 ms)
+  ✓ addItem увеличивает количество существующего товара (1 ms)
+  ✓ removeItem удаляет товар по id (1 ms)
+  ✓ countItems считает общее количество единиц (1 ms)
+
+Test Suites: 3 passed, 3 total
+Tests:       20 passed, 20 total
+Snapshots:   0 total
+Time:        0.413 s, estimated 1 s
+Ran all test suites.
